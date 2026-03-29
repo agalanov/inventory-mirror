@@ -17,19 +17,19 @@ const DeliveryOrdersPage = () => {
   };
 
   return (
-    <OperationsPageLayout title="Delivery Orders" selectedCount={selectedCount} totalCount={items.length}>
+    <OperationsPageLayout title="Заказы на доставку" selectedCount={selectedCount} totalCount={items.length}>
       <table className="w-full text-[12px]">
         <thead className="bg-muted/50 sticky top-0">
           <tr className="border-b border-border">
             <th className="w-8 px-2 py-2"><input type="checkbox" className="rounded border-border" checked={items.every((i) => i.selected)} onChange={toggleAll} /></th>
-            <th className="odoo-table-header text-left px-2 py-2"><span className="flex items-center gap-1">Reference <ArrowUpDown className="w-3 h-3" /></span></th>
-            <th className="odoo-table-header text-left px-2 py-2">Contact</th>
-            <th className="odoo-table-header text-left px-2 py-2">Scheduled Date</th>
-            <th className="odoo-table-header text-left px-2 py-2">Source Document</th>
-            <th className="odoo-table-header text-left px-2 py-2">From</th>
-            <th className="odoo-table-header text-left px-2 py-2">To</th>
-            <th className="odoo-table-header text-left px-2 py-2">Backorder</th>
-            <th className="odoo-table-header text-center px-2 py-2">Status</th>
+            <th className="odoo-table-header text-left px-2 py-2"><span className="flex items-center gap-1">Ссылка <ArrowUpDown className="w-3 h-3" /></span></th>
+            <th className="odoo-table-header text-left px-2 py-2">Контакт</th>
+            <th className="odoo-table-header text-left px-2 py-2">Плановая дата</th>
+            <th className="odoo-table-header text-left px-2 py-2">Исходный документ</th>
+            <th className="odoo-table-header text-left px-2 py-2">Откуда</th>
+            <th className="odoo-table-header text-left px-2 py-2">Куда</th>
+            <th className="odoo-table-header text-left px-2 py-2">Обратный заказ</th>
+            <th className="odoo-table-header text-center px-2 py-2">Статус</th>
           </tr>
         </thead>
         <tbody>
