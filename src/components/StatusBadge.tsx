@@ -4,6 +4,14 @@ type StatusBadgeProps = {
   status: string;
 };
 
+const statusLabels: Record<string, string> = {
+  draft: "Черновик",
+  waiting: "Ожидание",
+  ready: "Готово",
+  done: "Выполнено",
+  cancelled: "Отменено",
+};
+
 const statusStyles: Record<string, string> = {
   draft: "bg-muted text-muted-foreground",
   waiting: "bg-odoo-warning/15 text-odoo-warning",
@@ -16,11 +24,11 @@ const StatusBadge = ({ status }: StatusBadgeProps) => {
   return (
     <span
       className={cn(
-        "odoo-badge capitalize",
+        "odoo-badge",
         statusStyles[status] || statusStyles.draft
       )}
     >
-      {status}
+      {statusLabels[status] || status}
     </span>
   );
 };

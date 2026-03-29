@@ -3,22 +3,22 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useRef, useEffect } from "react";
 
 const topMenuItems = [
-  { label: "Inventory", path: "/" },
-  { label: "Overview", path: "/overview" },
+  { label: "Склад", path: "/" },
+  { label: "Обзор", path: "/overview" },
   {
-    label: "Operations",
+    label: "Операции",
     children: [
-      { label: "Transfers", path: "/operations/transfers" },
-      { label: "Receipts", path: "/operations/receipts" },
-      { label: "Delivery Orders", path: "/operations/delivery-orders" },
-      { label: "Returns", path: "/operations/returns" },
-      { label: "Scrap", path: "/operations/scrap" },
-      { label: "Replenishment", path: "/" },
+      { label: "Перемещения", path: "/operations/transfers" },
+      { label: "Поступления", path: "/operations/receipts" },
+      { label: "Заказы на доставку", path: "/operations/delivery-orders" },
+      { label: "Возвраты", path: "/operations/returns" },
+      { label: "Списание", path: "/operations/scrap" },
+      { label: "Пополнение", path: "/" },
     ],
   },
-  { label: "Products", path: "/products" },
-  { label: "Reporting", path: "/reporting" },
-  { label: "Configuration", path: "/configuration" },
+  { label: "Товары", path: "/products" },
+  { label: "Отчёты", path: "/reporting" },
+  { label: "Настройки", path: "/configuration" },
 ];
 
 const OdooNavbar = () => {
@@ -61,7 +61,7 @@ const OdooNavbar = () => {
                   <ChevronDown className="w-3 h-3" />
                 </button>
                 {openDropdown === item.label && (
-                  <div className="absolute top-full left-0 mt-1 bg-card border border-border rounded shadow-lg min-w-[180px] py-1 z-50">
+                  <div className="absolute top-full left-0 mt-1 bg-card border border-border rounded shadow-lg min-w-[200px] py-1 z-50">
                     {item.children.map((child) => (
                       <Link
                         key={child.label}

@@ -26,17 +26,17 @@ const OperationsPageLayout = ({
   return (
     <div className="flex-1 flex flex-col overflow-hidden">
       <div className="flex items-center gap-1.5 px-4 py-2 border-b border-border bg-card">
-        <button className="odoo-btn odoo-btn-primary">New</button>
+        <button className="odoo-btn odoo-btn-primary">Создать</button>
         {actionButtons}
         <span className="ml-3 text-[13px] text-foreground font-medium">{title}</span>
         <div className="flex-1" />
         {selectedCount > 0 && (
           <span className="odoo-badge bg-primary/10 text-primary border border-primary/20">
-            {selectedCount} selected ×
+            {selectedCount} выбрано ×
           </span>
         )}
         <button className="odoo-btn odoo-btn-secondary flex items-center gap-1">
-          <Settings2Icon /> Actions
+          <Settings2Icon /> Действия
         </button>
         <span className="text-[12px] text-muted-foreground ml-2">
           1-{totalCount} / {totalCount}

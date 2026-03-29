@@ -36,22 +36,20 @@ const LocationItem = ({ node, depth = 0 }: { node: LocationNode; depth?: number 
 const InventorySidebar = () => {
   return (
     <div className="w-[220px] border-r border-border bg-card flex-shrink-0 overflow-y-auto">
-      {/* Locations section */}
       <div className="p-3">
         <h3 className="text-[11px] font-bold uppercase tracking-wider text-odoo-purple mb-2 flex items-center gap-1">
           <span className="w-2 h-2 rounded-sm bg-odoo-purple" />
-          Locations
+          Местоположения
         </h3>
         {locationTree.map((node, i) => (
           <LocationItem key={i} node={node} />
         ))}
       </div>
 
-      {/* Trigger section */}
       <div className="p-3 border-t border-border">
         <h3 className="text-[11px] font-bold uppercase tracking-wider text-odoo-purple mb-2 flex items-center gap-1">
           <span className="w-2 h-2 rounded-sm bg-odoo-purple" />
-          Trigger
+          Триггер
         </h3>
         {triggerFilters.map((filter, i) => (
           <button

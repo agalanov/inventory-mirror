@@ -17,18 +17,18 @@ const ScrapPage = () => {
   };
 
   return (
-    <OperationsPageLayout title="Scrap Orders" selectedCount={selectedCount} totalCount={items.length}>
+    <OperationsPageLayout title="Списание" selectedCount={selectedCount} totalCount={items.length}>
       <table className="w-full text-[12px]">
         <thead className="bg-muted/50 sticky top-0">
           <tr className="border-b border-border">
             <th className="w-8 px-2 py-2"><input type="checkbox" className="rounded border-border" checked={items.every((i) => i.selected)} onChange={toggleAll} /></th>
-            <th className="odoo-table-header text-left px-2 py-2"><span className="flex items-center gap-1">Reference <ArrowUpDown className="w-3 h-3" /></span></th>
-            <th className="odoo-table-header text-left px-2 py-2">Product</th>
-            <th className="odoo-table-header text-right px-2 py-2">Quantity</th>
-            <th className="odoo-table-header text-left px-2 py-2">Source Location</th>
-            <th className="odoo-table-header text-left px-2 py-2">Scrap Location</th>
-            <th className="odoo-table-header text-left px-2 py-2">Date</th>
-            <th className="odoo-table-header text-center px-2 py-2">Status</th>
+            <th className="odoo-table-header text-left px-2 py-2"><span className="flex items-center gap-1">Ссылка <ArrowUpDown className="w-3 h-3" /></span></th>
+            <th className="odoo-table-header text-left px-2 py-2">Товар</th>
+            <th className="odoo-table-header text-right px-2 py-2">Количество</th>
+            <th className="odoo-table-header text-left px-2 py-2">Исходное местоположение</th>
+            <th className="odoo-table-header text-left px-2 py-2">Местоположение списания</th>
+            <th className="odoo-table-header text-left px-2 py-2">Дата</th>
+            <th className="odoo-table-header text-center px-2 py-2">Статус</th>
           </tr>
         </thead>
         <tbody>
