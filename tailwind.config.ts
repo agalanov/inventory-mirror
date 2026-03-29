@@ -13,12 +13,24 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["'Noto Sans'", "sans-serif"],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        "odoo-purple": "hsl(var(--odoo-purple))",
+        "odoo-teal": "hsl(var(--odoo-teal))",
+        "odoo-nav": {
+          DEFAULT: "hsl(var(--odoo-nav-bg))",
+          foreground: "hsl(var(--odoo-nav-fg))",
+        },
+        "odoo-warning": "hsl(var(--odoo-warning))",
+        "odoo-success": "hsl(var(--odoo-success))",
+        "odoo-info": "hsl(var(--odoo-info))",
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
@@ -65,20 +77,12 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
         },
       },
       animation: {
