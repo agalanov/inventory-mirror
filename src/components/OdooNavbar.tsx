@@ -16,7 +16,14 @@ const topMenuItems = [
       { label: "Пополнение", path: "/" },
     ],
   },
-  { label: "Товары", path: "/products" },
+  {
+    label: "Товары",
+    children: [
+      { label: "Товары", path: "/products" },
+      { label: "Варианты товаров", path: "/products/variants" },
+      { label: "Партии / Серийные номера", path: "/products/lots" },
+    ],
+  },
   { label: "Отчёты", path: "/reporting" },
   { label: "Настройки", path: "/configuration" },
 ];
@@ -27,6 +34,7 @@ const OdooNavbar = () => {
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const isOperationsActive = location.pathname.startsWith("/operations");
+  const isProductsActive = location.pathname.startsWith("/products");
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
@@ -51,7 +59,7 @@ const OdooNavbar = () => {
               <div key={item.label} className="relative">
                 <button
                   className={`px-2.5 py-1.5 rounded text-[13px] transition-colors flex items-center gap-1 ${
-                    isOperationsActive || openDropdown === item.label
+                    (item.label === "Операции" && isOperationsActive) || (item.label === "Товары" && isProductsActive) || openDropdown === item.label
                       ? "bg-white/15 font-medium"
                       : "hover:bg-white/10 text-white/80"
                   }`}

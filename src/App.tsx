@@ -10,6 +10,9 @@ import ReceiptsPage from "./pages/Receipts.tsx";
 import DeliveryOrdersPage from "./pages/DeliveryOrders.tsx";
 import ReturnsPage from "./pages/Returns.tsx";
 import ScrapPage from "./pages/Scrap.tsx";
+import ProductsPage from "./pages/Products.tsx";
+import ProductVariantsPage from "./pages/ProductVariants.tsx";
+import LotsSerialsPage from "./pages/LotsSerials.tsx";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +29,9 @@ const App = () => (
           <Route path="/operations/delivery-orders" element={<OperationsLayout><DeliveryOrdersPage /></OperationsLayout>} />
           <Route path="/operations/returns" element={<OperationsLayout><ReturnsPage /></OperationsLayout>} />
           <Route path="/operations/scrap" element={<OperationsLayout><ScrapPage /></OperationsLayout>} />
+          <Route path="/products" element={<OperationsLayout><ProductsPage /></OperationsLayout>} />
+          <Route path="/products/variants" element={<OperationsLayout><ProductVariantsPage /></OperationsLayout>} />
+          <Route path="/products/lots" element={<OperationsLayout><LotsSerialsPage /></OperationsLayout>} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
