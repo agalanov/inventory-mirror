@@ -19,7 +19,7 @@ const ProductVariantsPage = () => {
   return (
     <OperationsPageLayout
       title="Варианты товаров"
-      count={items.length}
+      totalCount={items.length}
       selectedCount={selectedCount}
     >
       <table className="w-full text-[13px]">

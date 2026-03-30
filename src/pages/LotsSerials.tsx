@@ -19,7 +19,7 @@ const LotsSerialsPage = () => {
   return (
     <OperationsPageLayout
       title="Партии / Серийные номера"
-      count={items.length}
+      totalCount={items.length}
       selectedCount={selectedCount}
     >
       <table className="w-full text-[13px]">
