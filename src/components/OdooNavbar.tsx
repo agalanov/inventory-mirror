@@ -16,7 +16,14 @@ const topMenuItems = [
       { label: "Пополнение", path: "/" },
     ],
   },
-  { label: "Товары", path: "/products" },
+  {
+    label: "Товары",
+    children: [
+      { label: "Товары", path: "/products" },
+      { label: "Варианты товаров", path: "/products/variants" },
+      { label: "Партии / Серийные номера", path: "/products/lots" },
+    ],
+  },
   { label: "Отчёты", path: "/reporting" },
   { label: "Настройки", path: "/configuration" },
 ];
@@ -27,6 +34,7 @@ const OdooNavbar = () => {
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const isOperationsActive = location.pathname.startsWith("/operations");
+  const isProductsActive = location.pathname.startsWith("/products");
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
